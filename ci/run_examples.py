@@ -26,7 +26,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TIMEOUT = 30
-JAVA_FLAGS = ['-Djava.awt.headless=true', '-Dfile.encoding=UTF-8', '-Dstdout.encoding=UTF-8',
+JAVA_FLAGS = ['-Xss4m', '-Djava.awt.headless=true', '-Dfile.encoding=UTF-8', '-Dstdout.encoding=UTF-8',
               '-Dstderr.encoding=UTF-8', '-Duser.language=tr', '-Duser.country=TR']
 VARIES = re.compile(r'(her [cç]al[ıi][sş]t[ıi]rmada|i[sş]letim sistemine g[oö]re) de[gğ]i[sş]ir', re.I)
 
